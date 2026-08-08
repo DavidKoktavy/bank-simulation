@@ -85,18 +85,3 @@ Current balance: 500.00
 ==============================================
 ```
 
-## Ideas for extending this project
-
-These are good next steps if you want to keep learning from this codebase:
-
-- Add interest calculation (e.g. `applyMonthlyInterest(double rate)`)
-- Add account types (`SavingsAccount`, `CheckingAccount`) using inheritance
-- Persist accounts to a file or SQLite database so data survives a restart
-- Add unit tests (e.g. with [Catch2](https://github.com/catchorg/Catch2) or GoogleTest)
-- Wrap it in a simple command-line menu for interactive use
-- Add multi-threading and a mutex around each account to simulate concurrent transactions safely
-
-## License
-
-Feel free to use this project for learning purposes. Consider adding an
-open-source license (e.g. MIT) if you plan to publish it publicly.
